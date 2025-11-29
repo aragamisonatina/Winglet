@@ -1,0 +1,4 @@
+requests>=2.31.0
+
+# optional: for windows toast notifications
+# win10toast>=0.9
